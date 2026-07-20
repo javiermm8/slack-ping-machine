@@ -22,3 +22,6 @@ If you wan't to recreate this project, just wait a few days for the final versio
 
 ## Asembly guide:
 Later.
+
+## Pictures:
+<img width="626" height="649" alt="Screenshot 2026-07-20 at 20 27 51" src="https://github.com/user-attachments/assets/dffc3d6c-182a-4455-933e-e1c80539e421" />
