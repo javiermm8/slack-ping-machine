@@ -21,7 +21,21 @@ If you wan't to recreate this project, just wait a few days for the final versio
 6. Execute the program
 
 ## Asembly guide:
-Later.
+> **Untested!** Will be updated as soon as I get the 3d printed enclosure.
 
-## Pictures:
+1. Start by feeding the paper into the printhead. You will need to separate the printhead roller, dont force it to rotate as it may damage the motor.
+2. Put the paper roll into the rounded space in the enclosure and the printhead just above. It should be held tight by the enclosure. Note that I haven't tested yet so some double sided tape may be needed to avoid vibrations.
+3. Screw the pcb into the enclosure lid.
+4. Place the battery on the enclosure wall with the help os some double sided tape.
+5. Place the raspberry pi zero 2w on the bottom of the enclosure.
+6. Connect the printhead ribben cable and the battery connector to the pcb.
+7. Screw the enclosure lid into place.
+
+Please let me know of any wrong tolerances or design flaws so I can fix them on the next version! 
+
+(Charge the battery with the port on the front, the one in the back is for the raspberry pi and must be always connected.
+
+The software side is still in eatly development, either way just put the go program and the python script on the pi, execute it and it should be good to go.
+
+## Picture
 <img width="626" height="649" alt="Screenshot 2026-07-20 at 20 27 51" src="https://github.com/user-attachments/assets/dffc3d6c-182a-4455-933e-e1c80539e421" />
